@@ -1,0 +1,6 @@
+# Generated / machine-specific, never commit
+chrome-agent-profile/      # agent Chrome user-data-dir (session data, large, per-machine)
+.playwright/               # playwright-cli workspace config/state
+.playwright-cli/           # snapshots, screenshots, artifacts written by commands
+node_modules/
+
